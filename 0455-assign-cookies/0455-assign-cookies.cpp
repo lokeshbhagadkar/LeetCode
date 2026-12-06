@@ -1,7 +1,7 @@
 class Solution {
 public:
-    //Date 6 Dec 2026
-    //preparing info 
+    // Date 6 Dec 2026
+    // preparing info
     int findContentChildren(vector<int>& g, vector<int>& s) {
 
         int n = g.size();
@@ -13,11 +13,10 @@ public:
 
         while (child < n && cookie < m) {
             if (g[child] <= s[cookie]) {
-                child++;      // this cookie satisfies the child
+                child++; // this cookie satisfies the child
             }
-            cookie++;         // either way, move to the next cookie
+            cookie++; // either way, move to the next cookie
         }
         return child;
     }
-        
 };
