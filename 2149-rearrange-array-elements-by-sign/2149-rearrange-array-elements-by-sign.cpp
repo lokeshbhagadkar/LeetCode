@@ -5,7 +5,7 @@ public:
         // try to mainatain 365 streak--->
         //target Google
         //
-        //Target to Hit
+        //Target to Hit atleast 300 D consistency
         //
         //
         //
